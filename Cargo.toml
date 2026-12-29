@@ -7,6 +7,7 @@ rust-version = "1.85"
 authors = ["Markus Mayer <widemeadows@gmail.com>"]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/sunsided/constraint-search"
+homepage = "https://planningandsearch.rs/crates/constraint-search/"
 readme = "README.md"
 keywords = ["constraint", "csp", "propagation", "puzzle", "backtracking"]
 categories = ["algorithms", "mathematics", "no-std"]
