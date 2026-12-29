@@ -10,6 +10,8 @@
 
 Finite-domain constraint satisfaction in Rust: variables with small domains, constraints that prune them, and search for the assignments that remain.
 
+Part of the [planning and search crates](https://planningandsearch.rs/); see also this crate's [overview page](https://planningandsearch.rs/crates/constraint-search/).
+
 ## Who this is for
 
 - Puzzle generators and solvers (Sudoku and its variants, nonograms, Minesweeper, Kakuro,
